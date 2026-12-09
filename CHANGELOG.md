@@ -1,3 +1,13 @@
+## 0.0.3 (2026-12-09)
+
+### Bug Fixes
+
+-  Disable generation of root resources ([a704f](https://github.com/Forsakringskassan/rimfrost-framework-regel-uppgiftskommentar-openapi/commit/a704fd4adc66491) Lars Persson)  
+-  **deps**  update jackson monorepo ([247d5](https://github.com/Forsakringskassan/rimfrost-framework-regel-uppgiftskommentar-openapi/commit/247d5bb854be7c2) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([6ebf0](https://github.com/Forsakringskassan/rimfrost-framework-regel-uppgiftskommentar-openapi/commit/6ebf0e22b66789a) renovate[bot])  
 ## 0.0.2 (2026-11-17)
 
 ### Bug Fixes
